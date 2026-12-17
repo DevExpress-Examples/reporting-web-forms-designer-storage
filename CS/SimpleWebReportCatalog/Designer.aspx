@@ -1,6 +1,6 @@
 ﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Designer.aspx.cs" Inherits="SimpleWebReportCatalog.Designer" %>
 
-<%@ Register Assembly="DevExpress.XtraReports.v24.2.Web.WebForms, Version=24.2.18.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+<%@ Register Assembly="DevExpress.XtraReports.v26.2.Web.WebForms, Version=26.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
     Namespace="DevExpress.XtraReports.Web" TagPrefix="dx" %>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -15,7 +15,7 @@
             actions.push({
                 text: "Close",
                 imageClassName: "customButton",
-                disabled: ko.observable(false),
+                disabled: false,
                 visible: true,
                 // The clickAction function recieves the client-side report model
                 // and allows you to interact with the opened report.
